@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="/Assets/John Doe-logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Personal Portfolio Project</title>
+</head>
+
+<body>
+    <section class="top">
+        <div class="center d-flex flex-column justify-content-center align-items-center">
+            <div class="img position-relative">
+                <img src="/Assets/MyIMG.png" alt="MyAvatar" class="main-img">
+                <h3 class="img-text">John Doe</h3>
+            </div>
+            <div class="info">
+                <h6><span class="font-tilt fs-2">Hi</span>, I’m <span class="font-tilt fs-2">John Doe</span>, a web
+                    developer who creates clean, modern, and responsive websites.
+                    I focus on building fast, user-friendly experiences that bring ideas to life on the web.</h6>
+            </div>
+            <button type="button" class="btn btn-dark mt-4">More About Me</button>
+        </div>
+    </section>
+    <div class="services d-flex justify-content-center gap-4 align-items-center flex-wrap">
+        <div class="card border-0 mx-2">
+            <img src="/Assets/fast services.png" alt="Fast Delivery">
+            <h6 class="text-center">Fast & On-Time Delivery</h6>
+        </div>
+        <div class="card border-0 mx-2">
+            <img src="/Assets/Responsive design.png" alt="Responsive Design">
+            <h6 class="text-center">Fully Responsive Websites</h6>
+        </div>
+        <div class="card border-0 mx-2">
+            <img src="/Assets/custom layout.png" alt="Custom Layout">
+            <h6 class="text-center">Custom Layouts</h6>
+        </div>
+        <div class="card border-0 mx-2">
+            <img src="/Assets/budget_friendly.png" alt="Budget-Friendly">
+            <h6 class="text-center">Budget-Friendly Websites</h6>
+        </div>
+
+    </div>
+     <section class="aboutMe py-5  mt-5">
+        <h1 class="text-center font-tilt my-5">About Me</h1>
+        <div class="content d-flex flex-column flex-md-row container-lg">
+
+            <div class="col-12 col-md-6 col-lg-6 justify-content-center img box1">
+                <img src="/Assets/Laptop_Img.png" alt="Laptop Coding Img">
+                <div class="rhombus"></div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-6 d-flex justify-content-start flex-column about box2">
+
+                <p>Hi, I’m John Doe, a passionate web developer focused on building clean, modern, and fully responsive
+                    websites. I specialize in creating fast, user-friendly experiences that not only look great but also
+                    perform smoothly across all devices.
+
+                    I enjoy turning ideas into real, functional projects using modern web technologies and best
+                    development practices. My goal is always to deliver high-quality work that helps individuals and
+                    businesses grow online.
+
+                    When I’m not coding, I’m constantly learning new tools, improving my skills, and exploring better
+                    ways to build for the web.</p>
+            </div>
+        </div>
+    </section>
+
+   <section class="sample-project py-5  mt-5">
+        <h1 class="text-center mt-5 text-white">Projects Showcase</h1>
+        <div class="showcase m-auto mt-5" id="showcase">
+            <div class="showcase-cards d-flex">
+                <div class="card"><img src="/Assets/anon responsive mobile.png" alt="anon site mobile view"></div>
+                <div class="card"><img src="/Assets/dashboard mobile.png" alt="Dashboard"></div>
+                <div class="card"><img src="/Assets/Homeverse mobile.png" alt="HomeVerse"></div>
+                <div class="card"><img src="/Assets/netflix phone view.png" alt="Netflix clone"></div>
+                <div class="card"><img src="/Assets/Travel Website mobile.png" alt="Travel Website"></div>
+            </div>
+        </div>
+        <div class="pagination d-flex justify-content-center gap-3 mt-3">
+            <button class="btn btn-dark">Prev</button>
+            <button class="btn btn-dark" id="next">Next</button>
+        </div>
+    </section>
+
+  <section class="pricing  mt-5">
+        <div class="cards d-flex flex-column flex-md-row container-lg gap-3 mt-5">
+            <div class="card">
+                <h1>Basic</h1>
+                <p class="text-secondary">plan</p>
+                <div class="target">Target: Small projects or simple tasks.</div>
+                <ul>
+                    <li class="mt-2">Price: Low (e.g., $50–$100)</li>
+                    <li class="mt-2">The Design is given by customer itself</li>
+                    <li class="mt-2">Delivery Time: 3–5 days</li>
+                    <li class="mt-2">Services Included:</li>
+                    <li class="mt-2" class="mx-4">1 simple webpage / landing page</li>
+                    <li class="mt-2" class="mx-4">Basic responsive design</li>
+                    <li class="mt-2" class="mx-4">Up to 3 sections (e.g., About, Contact, Projects)</li>
+                    <li class="mt-2" class="mx-4">Minimal animations / interactions</li>
+                    <li class="mt-2">Extras: Can add small tweaks for extra cost</li>
+                </ul>
+                <button class="btn btn-dark">Buy Subscription</button>
+            </div>
+
+
+
+            <div class="card">
+                <h1>Standard</h1>
+                <p class="text-secondary">plan</p>
+                <div class="target">Target: Medium projects or more polished work.</div>
+                <ul>
+                    <li class="mt-2">Price: Low (e.g., $50–$100)</li>
+                    <li class="mt-2">The Design is given by customer itself</li>
+                    <li class="mt-2">Delivery Time: 3–5 days</li>
+                    <li class="mt-2">Services Included:</li>
+                    <li class="mt-2" class="mx-4">Up to 3–5 pages (e.g., Home, About, Projects, Blog, Contact)</li>
+                    <li class="mt-2" class="mx-4">Fully responsive design</li>
+                    <li class="mt-2" class="mx-4">Smooth animations and hover effects</li>
+                    <li class="mt-2" class="mx-4">Integration of basic interactive elements (sliders, modals)</li>
+                    <li class="mt-2" class="mx-4">Basic SEO optimization</li>
+                    <li class="mt-2" class="mx-4">Basic form functionality (like contact form)</li>
+                </ul>
+                <button class="btn btn-dark">Buy Subscription</button>
+            </div>
+
+
+
+
+
+            <div class="card">
+                <h1>Premium</h1>
+                <p class="text-secondary">plan</p>
+                <div class="target">Target: Large projects or full-featured portfolio / websites.</div>
+                <ul>
+                    <li class="mt-2">Price: High (e.g., $400–$700+)</li>
+                    <li class="mt-2">The Design is given by customer itself</li>
+                    <li class="mt-2">Delivery Time: 10–20 days</li>
+                    <li class="mt-2">Services Included:</li>
+                    <li class="mt-2" class="mx-4">Unlimited pages / sections</li>
+                    <li class="mt-2" class="mx-4">Advanced responsive design with breakpoints for all devices</li>
+                    <li class="mt-2" class="mx-4">Animations, hover effects, parallax, and micro-interactions</li>
+                    <li class="mt-2" class="mx-4">Integration of advanced functionality (API, chat, dynamic content)
+                    </li>
+                    <li class="mt-2" class="mx-4">SEO optimization and performance optimization</li>
+                    <li class="mt-2" class="mx-4">CMS or admin panel if required</li>
+                    <li class="mt-2" class="mx-4">Priority support</li>
+                </ul>
+                <button class="btn btn-dark">Buy Subscription</button>
+            </div>
+
+        </div>
+    </section>
+
+     <div class="reviews mt-5">
+        <h1 class="font-tilt my-5 text-center">What My Clients say!</h1>
+        <div class="slider d-flex">
+            <div class="item-group d-flex">
+                <div class="items border">
+                    <div class="d-flex gap-3">
+                        <div class="img mt-3">
+                            <img src="/Assets/testimonial1.jpg" height="100%" width="100%" alt="testimonial1">
+                        </div>
+                        <div class="name text-white mt-4"><span>Ahmed Raza</span><br><span>Bussiness Owner</span>
+                            <div class="rating mt-2">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="p-3 text-white mt-4">I hired him for a full website redesign. The communication was clear
+                        from the start and he
+                        followed the requirements closely. There were a few revisions, but he handled them patiently
+                        and delivered a clean, working site that fits my business needs</p>
+                </div>
+                <div class="items border">
+                    <div class="d-flex gap-3">
+                        <div class="img mt-3">
+                            <img src="/Assets/testimonial6.jpg" height="100%" width="100%" alt="testimonial1">
+                        </div>
+                        <div class="name text-white mt-4"><span>Sarah Khan</span><br><span>Startup Founder</span>
+                            <div class="rating mt-2">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="p-3 text-white mt-4">He managed our landing page and performance optimization. The work
+                        was completed within the agreed timeline. He gave practical suggestions that actually improved
+                        user experience instead of just focusing on looks</p>
+                </div>
+                <div class="items border">
+                    <div class="d-flex gap-3">
+                        <div class="img mt-3">
+                            <img src="/Assets/testimonial2.jpg" height="100%" width="100%" alt="testimonial1">
+                        </div>
+                        <div class="name text-white mt-4"><span>Usman Ali</span><br><span>E-Commerce store
+                                Manager</span>
+                            <div class="rating mt-2">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="p-3 text-white mt-4">Our store had several layout and speed issues. He fixed the
+                        structure, improved loading time, and ensured mobile responsiveness. The results were noticeable
+                        within days. Overall, a reliable developer who understands real project constraints.</p>
+                </div>
+                <div class="items border">
+                    <div class="d-flex gap-3">
+                        <div class="img mt-3">
+                            <img src="/Assets/testimonial7.jpg" height="100%" width="100%" alt="testimonial1">
+                        </div>
+                        <div class="name text-white mt-4"><span>Ayesha Malik</span><br><span>Digital Marketer</span>
+                            <div class="rating mt-2">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="p-3 text-white mt-4">We worked together on multiple website updates. He followed
+                        instructions accurately and asked the right questions when something was unclear. The final
+                        output matched our marketing requirements without unnecessary delays</p>
+                </div>
+                <div class="items border">
+                    <div class="d-flex gap-3">
+                        <div class="img mt-3">
+                            <img src="/Assets/testimonial3.jpg" height="100%" width="100%" alt="testimonial1">
+                        </div>
+                        <div class="name text-white mt-4"><span>Bilal Ahmed</span><br><span>Freelancer</span>
+                            <div class="rating mt-2">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="p-3 text-white mt-4">I needed help finishing a client project under a tight deadline. He
+                        picked up the task quickly and handled the frontend work properly. The code was structured and
+                        easy to maintain, which saved me time later</p>
+                </div>
+                <div class="items border">
+                    <div class="d-flex gap-3">
+                        <div class="img mt-3">
+                            <img src="/Assets/testimonial8.jpg" height="100%" width="100%" alt="testimonial1">
+                        </div>
+                        <div class="name text-white mt-4"><span>Hina Noor</span><br><span>Online Store Owner</span>
+                            <div class="rating mt-2">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="p-3 text-white mt-4">He developed my store layout and fixed checkout issues that were
+                        affecting sales. Since the update, the flow feels smoother and customers face fewer errors. His
+                        work had a direct positive impact on my business</p>
+                </div>
+                <div class="items border">
+                    <div class="d-flex gap-3">
+                        <div class="img mt-3">
+                            <img src="/Assets/testimonial4.jpg" height="100%" width="100%" alt="testimonial1">
+                        </div>
+                        <div class="name text-white mt-4"><span>Farhan Siddiqui</span><br><span>Tech Entrepreneur</span>
+                            <div class="rating mt-2">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="p-3 text-white mt-4">I hired him for a prototype website for our startup. He delivered the
+                        core features exactly as specified and kept things simple and functional. The project stayed on
+                        track without unnecessary complications.</p>
+                </div>
+                <div class="items border">
+                    <div class="d-flex gap-3">
+                        <div class="img mt-3">
+                            <img src="/Assets/testimonial5.jpg" height="100%" width="100%" alt="testimonial1">
+                        </div>
+                        <div class="name text-white mt-4"><span>Farhan Akhtar</span><br><span>Content Creator</span>
+                            <div class="rating mt-2">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="p-3 text-white mt-4">My website needed several content and layout adjustments. He made the
+                        required changes carefully and ensured everything worked properly across devices. The
+                        collaboration was smooth and results were consistent with expectations</p>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+
+        <section class="contact d-flex justify-content-center flex-column mt-5">
+        <h1 class="text-white text-center">Contact Me</h1>
+        <div class="contact-window m-auto mt-5 border-0">
+            <div class="form-check w-100">
+                <label for="search1" class="text-white">Name:</label><br>
+                <input type="text" name="search" class="search form-control" id="search1">
+            </div>
+            <div class="d-flex justify-content-center text-white vertical">
+
+                <div class="form-check w-50">
+                    <label for="search2 text-white">Email:</label><br>
+                    <input type="text" name="search" class="search form-control w-100" id="search2">
+                </div>
+                <div class="form-check w-50">
+                    <label for="search3 text-white">Bussiness Name:</label><br>
+                    <input type="text" name="search" class="search form-control w-100" id="search3">
+                </div>
+            </div>
+            <div class="form-check mt-5">
+                <textarea name="area" id="area" class="p-4 form-control" rows="7" cols="70" placeholder="Write a message to me"></textarea>
+            </div>
+            <button class="submit btn btn-dark w-100 mt-4">Submit</button>
+        </div>
+    </section>
+
+ <section class="footer mt-5">
+        <div class="icons d-flex justify-content-center">
+            <i class="fa-brands fa-tiktok"></i>
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-youtube"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-twitter"></i>
+        </div>
+        <ul class="list-group list-group-horizontal justify-content-center mt-5 gap-3 flex-wrap">
+            <li class="list-group-item bg-dark text-white border-0">Home</li>
+            <li class="list-group-item bg-dark text-white border-0">Services</li>
+            <li class="list-group-item bg-dark text-white border-0">About</li>
+            <li class="list-group-item bg-dark text-white border-0">Projects</li>
+            <li class="list-group-item bg-dark text-white border-0">Contact</li>
+        </ul>
+        <div class="foot">
+            Made By MuhammadRoman Itself
+        </div>
+
+    </section> 
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>

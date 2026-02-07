@@ -1,0 +1,192 @@
+@media screen and (min-width: 300px) and (max-width: 800px){
+.info{
+    width: 80% !important;
+    margin: auto;
+}
+}
+@media screen and (min-width: 300px) and (max-width: 500px){
+.top .img img{
+height: 300px;
+width: 300px;
+margin-top: 10%;
+}
+.top{
+    height: 80vh !important;
+}
+.footer{
+    height: fit-content !important;
+    padding-bottom: 50px;
+}
+.icons{
+    display: flex;
+    flex-direction: column !important;
+    align-items: center;
+}
+}
+@media screen and (min-width: 800px) and (max-width: 1200px){
+    .services{
+        height: fit-content !important;
+    }
+    .services .card{
+        height: 300px !important;
+    }
+    .aboutMe{
+        height: fit-content !important;
+    }
+
+    .box1 img, .rhombus{
+         height: 300px !important;
+         width: 300px !important;
+         margin-top: 10%;
+    }
+    .content{
+        position: relative;
+        overflow: auto;
+    }
+    .box1{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .box2{
+        animation: none !important;
+        height: 400px !important;
+        width: 400px !important;
+        margin-top: 0px !important;
+        justify-content: center;
+        align-items: center;
+    }
+    .box2 p{
+        height: 100%;
+        width: 350px;;
+    }
+    .showcase{
+        height: 60vh !important;
+        background: none !important;
+    }
+    .showcase-cards{
+        width: 100% !important;
+        left: 0;
+        }
+    
+}
+@media screen and (min-width: 400px) and (max-width: 800px){
+    .services{
+        height: fit-content !important;
+    }
+    .services .card{
+        height: 300px !important;
+    }
+    .aboutMe{
+        max-height: fit-content !important;
+    }
+
+    .box1 img, .rhombus{
+         height: 400px !important;
+         width: 400px !important;
+         margin-top: 10%;
+    }
+    .content{
+        position: relative;
+        display: flex;
+        flex-direction: column !important;
+        overflow: auto;
+    }
+    .box1{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+    }
+    .box2{
+        animation: none !important;
+        width: 100% !important;
+        margin-top: 0px !important;
+        justify-content: center;
+        align-items: center;
+        height: fit-content !important;
+        margin-top: 50px;
+        font-size: 15px;
+    }
+      .showcase{
+        height: 60vh !important;
+        background: none !important;
+    }
+    .showcase-cards{
+        width: 100% !important;
+        left: 0;
+        }
+        .pricing{
+            height: fit-content !important;
+        }
+    .pricing .card{
+        width: 100% !important;
+    }
+    /* .top, .pricing, .services, .aboutMe, .sample-project, .contact{
+    max-height: fit-content !important;
+} */
+}
+
+@media screen and (min-width: 300px) and (max-width: 400px){
+    .services{
+        height: fit-content !important;
+    }
+    .services .card{
+        height: 300px !important;
+    }
+    .aboutMe{
+        max-height: fit-content !important;
+    }
+
+    .box1 img, .rhombus{
+         height: 300px !important;
+         width: 300px !important;
+         margin-top: 10%;
+    }
+    .content{
+        position: relative;
+        display: flex;
+        flex-direction: column !important;
+        overflow: auto;
+    }
+    .box1{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+    }
+    .box2{
+        animation: none !important;
+        width: 100% !important;
+        margin-top: 0px !important;
+        justify-content: center;
+        align-items: center;
+        height: fit-content !important;
+        margin-top: 50px;
+        font-size: 13px;
+    }
+    .showcase{
+        height: 60vh !important;
+        background: none !important;
+    }
+    .showcase-cards{
+        width: 100% !important;
+        left: 0;
+        }
+        .pricing{
+            height: fit-content !important;
+        }
+    .pricing .card{
+        width: 100% !important;
+    }
+  
+    .vertical{
+        flex-direction: column !important;
+    }
+    .vertical .form-check{
+        width: 100% !important;
+    }
+    /* .top, .pricing, .services, .aboutMe, .sample-project, .contact{
+    max-height: fit-content !important;
+} */
+}
